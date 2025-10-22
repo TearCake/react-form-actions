@@ -1,0 +1,39 @@
+{
+  "opinions": [
+    {
+      "id": 1761029838012,
+      "votes": 5,
+      "userName": "tearcake",
+      "title": "check",
+      "body": "checking submit button"
+    },
+    {
+      "id": 1761029418669,
+      "votes": 3,
+      "userName": "Testing",
+      "title": "Testing the connection",
+      "body": "Database connection checking"
+    },
+    {
+      "id": 1761029377265,
+      "votes": -1,
+      "userName": "Aditya",
+      "title": "Newbie, Rookie",
+      "body": "I am new to React and I think its awesome"
+    },
+    {
+      "id": 1,
+      "userName": "Maximilian Schwarzmüller",
+      "title": "Do yourself a favor and learn React!",
+      "body": "React is an amazing JavaScript library!\n\nDespite all it's shortcomings.",
+      "votes": 0
+    },
+    {
+      "id": 2,
+      "userName": "Maximilian Schwarzmüller",
+      "title": "React has more depth than you might first think!",
+      "body": "React is a great library to learn, but it's not just about the basics. Dive deeper!\nFor example with this course!",
+      "votes": 0
+    }
+  ]
+}
